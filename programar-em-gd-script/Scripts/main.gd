@@ -1,14 +1,11 @@
 extends Node
 
 
-# Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	print(" Olá mundo!")
-	$Label.text = "Olá Mundo!"
-	$Label.modulate = Color.AQUAMARINE
-
-func _input(event):
-	if event.is_action_pressed("My_Action"):
-		$Label.modulate = Color.RED
-	if event.is_action_released("My_Action"):
-		$Label.modulate = Color.AQUAMARINE
+	var result = add(3,5)
+	result = add(result,10)
+	print(result)
+	
+func add(num1,num2):
+	var result = num1 + num2
+	return result 
