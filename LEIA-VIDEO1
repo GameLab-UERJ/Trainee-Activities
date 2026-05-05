@@ -12,3 +12,13 @@ Começei a criação do mundo e plataformas animadas, coloquei e configurei a ca
 acrescentei a cena de coletáveis que serao moedas no mapa.
 criei a morte do player e o respaw no incio do jogo/fase.
 coloquei o fundo do mapa.
+
+# Quarto Commit
+Realizei melhorias na movimentação do player, nas animações de morte
+Adicionei inimigos no jogo.
+
+#Ultimo Commit
+Terminei o cenário
+adicionei sistema de pontuação e sistema de som.
+as moedas ainda bugam na pontuação por algum motivo que ainda nao descobri.
+creio que demore para sumir e de para pegar duas vezes.

@@ -15,6 +15,14 @@ run/main_scene="uid://dxkcylmgp2ctj"
 config/features=PackedStringArray("4.6", "Mobile")
 config/icon="res://icon.svg"
 
+[audio]
+
+buses/default_bus_layout="uid://cyk88lm8t6ou8"
+
+[autoload]
+
+Music="*uid://cpi1jid0ssw2w"
+
 [input]
 
 jump={
