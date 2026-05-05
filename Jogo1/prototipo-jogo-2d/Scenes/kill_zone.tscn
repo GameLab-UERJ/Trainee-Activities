@@ -1,10 +1,25 @@
 [gd_scene format=3 uid="uid://bu4i5dvumfmam"]
 
-[ext_resource type="Script" uid="uid://d1o0ocy0ucu0v" path="res://Scenes/kill_zone.gd" id="1_d6013"]
+[sub_resource type="GDScript" id="GDScript_8fbta"]
+script/source = "extends Area2D
+
+@onready var timer: Timer = $Timer
+
+func _on_body_entered(body):
+	print(\"You died\")
+	Engine.time_scale = 0.4
+	body.get_node(\"CollisionShape2D\").queue_free()
+	timer.start()
+
+
+func _on_timer_timeout() -> void:
+	Engine.time_scale = 1.0
+	get_tree().reload_current_scene()
+"
 
 [node name="KillZone" type="Area2D" unique_id=1152228513]
 collision_mask = 2
-script = ExtResource("1_d6013")
+script = SubResource("GDScript_8fbta")
 
 [node name="Timer" type="Timer" parent="." unique_id=527617369]
 wait_time = 0.6

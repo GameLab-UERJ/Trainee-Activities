@@ -3,6 +3,18 @@
 [ext_resource type="Script" uid="uid://d0w3wnmbiux34" path="res://Player/character_body_2d.gd" id="1_q3lat"]
 [ext_resource type="Texture2D" uid="uid://djl52gkscvx3l" path="res://Assets/dungeonSprites_ v1.5/dragon_.png" id="2_tok1r"]
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_3mea3"]
+atlas = ExtResource("2_tok1r")
+region = Rect2(0, 120, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7v5gs"]
+atlas = ExtResource("2_tok1r")
+region = Rect2(24, 120, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8sa4y"]
+atlas = ExtResource("2_tok1r")
+region = Rect2(48, 120, 24, 24)
+
 [sub_resource type="AtlasTexture" id="AtlasTexture_ddoul"]
 atlas = ExtResource("2_tok1r")
 region = Rect2(0, 72, 24, 24)
@@ -35,8 +47,42 @@ region = Rect2(48, 0, 24, 24)
 atlas = ExtResource("2_tok1r")
 region = Rect2(72, 0, 24, 24)
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_q3lat"]
+atlas = ExtResource("2_tok1r")
+region = Rect2(24, 48, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tok1r"]
+atlas = ExtResource("2_tok1r")
+region = Rect2(0, 48, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5wa8t"]
+atlas = ExtResource("2_tok1r")
+region = Rect2(24, 48, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p7tob"]
+atlas = ExtResource("2_tok1r")
+region = Rect2(48, 48, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dm7nj"]
+atlas = ExtResource("2_tok1r")
+region = Rect2(72, 48, 24, 24)
+
 [sub_resource type="SpriteFrames" id="SpriteFrames_6ysni"]
 animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3mea3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7v5gs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8sa4y")
+}],
+"loop": false,
+"name": &"died",
+"speed": 5.0
+}, {
 "frames": [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_ddoul")
@@ -63,12 +109,37 @@ animations = [{
 "texture": SubResource("AtlasTexture_v0k0e")
 }],
 "loop": true,
-"name": &"default",
+"name": &"idle",
 "speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q3lat")
+}],
+"loop": true,
+"name": &"jump",
+"speed": 9.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tok1r")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5wa8t")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p7tob")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dm7nj")
+}],
+"loop": true,
+"name": &"run",
+"speed": 5.0
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_vlldt"]
-size = Vector2(7, 14)
+size = Vector2(7, 12)
 
 [node name="Player" type="Node2D" unique_id=967015199]
 z_index = 1
@@ -80,11 +151,13 @@ script = ExtResource("1_q3lat")
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="CharacterBody2D" unique_id=324425304]
 position = Vector2(0, -12)
 sprite_frames = SubResource("SpriteFrames_6ysni")
-autoplay = "default"
-frame_progress = 0.940993
+animation = &"died"
+autoplay = "idle"
+frame = 2
+frame_progress = 1.0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=1397524280]
-position = Vector2(0.5, -8)
+position = Vector2(0.5, -9)
 shape = SubResource("RectangleShape2D_vlldt")
 
 [node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=802081934]
