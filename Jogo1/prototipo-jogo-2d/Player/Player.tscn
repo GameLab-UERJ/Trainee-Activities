@@ -68,9 +68,10 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_vlldt"]
-size = Vector2(8, 14)
+size = Vector2(7, 14)
 
 [node name="Player" type="Node2D" unique_id=967015199]
+z_index = 1
 
 [node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=1099552158]
 script = ExtResource("1_q3lat")
@@ -82,5 +83,8 @@ autoplay = "default"
 frame_progress = 0.940993
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=1397524280]
-position = Vector2(0, -8)
+position = Vector2(0.5, -8)
 shape = SubResource("RectangleShape2D_vlldt")
+
+[node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=802081934]
+zoom = Vector2(4, 4)
