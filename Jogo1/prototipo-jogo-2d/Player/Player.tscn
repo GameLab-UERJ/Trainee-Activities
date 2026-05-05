@@ -74,6 +74,7 @@ size = Vector2(7, 14)
 z_index = 1
 
 [node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=1099552158]
+collision_layer = 2
 script = ExtResource("1_q3lat")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="CharacterBody2D" unique_id=324425304]
@@ -88,3 +89,5 @@ shape = SubResource("RectangleShape2D_vlldt")
 
 [node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=802081934]
 zoom = Vector2(4, 4)
+limit_bottom = 180
+limit_smoothed = true
