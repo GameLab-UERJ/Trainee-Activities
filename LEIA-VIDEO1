@@ -1,0 +1,6 @@
+# Relatório do que foi feito a partido do vídeo "How to make a Video Game - Godot Beginner Tutorial"
+
+Após ver o video " How to make a Video Game - Godot Beginner Tutorial " começei a realizar o meu protótipo de jogo seguindo o vídeo.
+Primeira parte do meu desenvolvimento foi criar os arquivos iniciais para armazenar organizadamente o conteudo, criei as pastas Assets, Player, Scenes e Scripts.
+Logo apos a organização comecei o desenvolvimento do personagem, criando seu nó, colocando o modelo de animação baixando os assets gratuitos, criando seu sistema
+de colisão e sua camera.
