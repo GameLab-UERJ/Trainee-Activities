@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://d0cuhna4muoiv"]
+
+[ext_resource type="Script" uid="uid://dq3tnch34hb8o" path="res://Scripts/main.gd" id="1_jjgbg"]
+
+[node name="Main" type="Node" unique_id=835096167]
+script = ExtResource("1_jjgbg")
+
+[node name="Label" type="Label" parent="." unique_id=2013043567]
+offset_left = -1.0
+offset_right = 152.0
+offset_bottom = 50.0
+theme_override_font_sizes/font_size = 20
+text = "Isso é uma label"
+horizontal_alignment = 1
+vertical_alignment = 1
