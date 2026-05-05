@@ -22,3 +22,6 @@ Terminei o cenário
 adicionei sistema de pontuação e sistema de som.
 as moedas ainda bugam na pontuação por algum motivo que ainda nao descobri.
 creio que demore para sumir e de para pegar duas vezes.
+
+#Versao 1.1
+Problema de pegar varias moedas em uma foi resolvido, diminui o tempo da animação até elas desaparecerem e aumentei o espaço entre moedas grudadas.

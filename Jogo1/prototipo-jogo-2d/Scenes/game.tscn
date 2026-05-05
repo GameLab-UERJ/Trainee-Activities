@@ -570,22 +570,22 @@ position = Vector2(565, 72)
 position = Vector2(536, -40)
 
 [node name="Coins4" parent="Coins" unique_id=642514302 instance=ExtResource("7_1l0tm")]
-position = Vector2(-33, 47)
+position = Vector2(-40, 45)
 
 [node name="Coins8" parent="Coins" unique_id=977215941 instance=ExtResource("7_1l0tm")]
 position = Vector2(-70, 57)
 
 [node name="Coins5" parent="Coins" unique_id=595393599 instance=ExtResource("7_1l0tm")]
-position = Vector2(-16, 47)
+position = Vector2(-9, 45)
 
 [node name="Coins9" parent="Coins" unique_id=1470981912 instance=ExtResource("7_1l0tm")]
 position = Vector2(186, 38)
 
 [node name="Coins6" parent="Coins" unique_id=1326819289 instance=ExtResource("7_1l0tm")]
-position = Vector2(-16, 67)
+position = Vector2(-9, 71)
 
 [node name="Coins7" parent="Coins" unique_id=535443843 instance=ExtResource("7_1l0tm")]
-position = Vector2(-33, 68)
+position = Vector2(-39, 71)
 
 [node name="tiles" type="Node" parent="." unique_id=1124404180]
 

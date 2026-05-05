@@ -5,6 +5,7 @@ extends Node
 var score = 0
 func add_point():
 	score += 1
+	print(score)
 	if score < 10:
 		score_lable.text = "Parabens pela tentativa! Voce pegou " + str(score) + "/15, voce consegue achar todas?"
 	
