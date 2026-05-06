@@ -1,11 +1,16 @@
 extends Node
 
+enum Aligment { ALLY, NEUTRAL, ENEMY }
+
+@export var my_aligment : Aligment
 
 func _ready() -> void:
-	var result = add(3,5)
-	result = add(result,10)
-	print(result)
+	match my_aligment:
+		Aligment.ALLY:
+			print("Olá, amigo")
+		Aligment.NEUTRAL:
+			print("Eu vim em paz")
+		Aligment.ENEMY:
+			print("Prove minha ira!")
+		
 	
-func add(num1,num2):
-	var result = num1 + num2
-	return result 
