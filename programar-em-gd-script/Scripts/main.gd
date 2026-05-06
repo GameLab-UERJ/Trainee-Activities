@@ -1,16 +1,19 @@
 extends Node
 
-enum Aligment { ALLY, NEUTRAL, ENEMY }
+signal leveled_up(msg)
 
-@export var my_aligment : Aligment
+var xp := 0
 
-func _ready() -> void:
-	match my_aligment:
-		Aligment.ALLY:
-			print("Olá, amigo")
-		Aligment.NEUTRAL:
-			print("Eu vim em paz")
-		Aligment.ENEMY:
-			print("Prove minha ira!")
-		
+func _ready() :
+	leveled_up.connect(_on_leveled_up)
 	
+func _on_timer_timeout():
+	xp += 5
+	print(xp)
+	if xp >= 20:
+		xp = 0
+		leveled_up.emit(" Subiu de Nivel! ")
+
+
+func _on_leveled_up(msg):
+	print(msg)
