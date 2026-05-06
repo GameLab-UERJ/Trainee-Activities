@@ -8,5 +8,5 @@ script = ExtResource("1_jjgbg")
 [node name="Timer" type="Timer" parent="." unique_id=225734829]
 autostart = true
 
-[connection signal="leveled_up" from="." to="." method="_on_leveled_up"]
+[connection signal="health_changed" from="." to="." method="_on_health_changed"]
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
