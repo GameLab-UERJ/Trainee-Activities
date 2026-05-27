@@ -1,0 +1,17 @@
+# Relatório do que foi feito a partido do vídeo "How to program in Godot - GDScript Tutorial"
+Começamos simplesmente aprendendo o basico e usando o print para colocar uma mensagem
+Aprendemos um pouco da diferença da syntax do gdscript para outras linguagens 
+Coloquei um label e modifiquei atravez do script suas mensagens e cor
+Aprendi um pouco de input colocando a condição de apertar "Espaço" para o lable mudar de cor, e soltar para voltar a cor original
+Utilizei um pouco do if, praticamente o mesmo de python e outras linguagens
+Mexi mais um pouco para conhecer as variáveis.
+mexi nas funções
+Documentação para ver tudo o que pode ser feito.
+Usei array e loops
+Entendi e testei como se usa o dictionaries
+Usei o enum junto ao match para criar sistema de inimigo e aliado
+Aprendi o basico de sinais 
+Apredi de set e get 
+Utilizei classes para matar personagens
+entendi por alto inner classes, inheritances, comnposition e call down sinal up.
+Esse vídeo me deu um norte e claridade nas funcionalidades do gdscript, me facilitara na criação de futuros projetos.

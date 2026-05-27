@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://d0cuhna4muoiv"]
+
+[ext_resource type="Script" uid="uid://dq3tnch34hb8o" path="res://Scripts/main.gd" id="1_jjgbg"]
+[ext_resource type="Script" uid="uid://d1um5rr3iykuw" path="res://Scripts/caracter.gd" id="2_bo1nx"]
+
+[node name="Main" type="Node" unique_id=835096167 node_paths=PackedStringArray("character_to_kill")]
+script = ExtResource("1_jjgbg")
+character_to_kill = NodePath("Character3")
+
+[node name="Character" type="Node" parent="." unique_id=1195744359]
+script = ExtResource("2_bo1nx")
+profession = "Poction Seler"
+health = 40
+
+[node name="Character2" type="Node" parent="." unique_id=408981441]
+script = ExtResource("2_bo1nx")
+profession = "Ex adventure"
+health = 30
+
+[node name="Character3" type="Node" parent="." unique_id=495993740]
+script = ExtResource("2_bo1nx")
+profession = "Knight"
+health = 150
