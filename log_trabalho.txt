@@ -1,0 +1,5 @@
+Dia 14/12/2026 - Godot is basically just nodes -player character, enemies, menus... everything is built upon nodes. What we do in godot is unite a bunch of nodes in scenes and make it work together to perform as the game intended. 
+
+Basically we have an expansion on the nodes: nodes are the basic building block and then we form the game on top of lots of nodes. As it would become confusing to have 50 thousand nodes on a simple game, godot separate them by grouping each other on scenes - so we can have a character scene built with 10 nodes, a level scene with 30 scenes that perform differently and so on. We then form a Scene tree. 
+
+Work done on the day - Created the first playable_version and made the first "Level design". Also, subtle note -realized it is basically a must have to bring the mouse so I can actually do things properly, otherwise it gets really messy.
