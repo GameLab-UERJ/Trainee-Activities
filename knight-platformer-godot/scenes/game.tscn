@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://btbspj7tv152l"]
 
+[ext_resource type="Script" uid="uid://d3x175hf2hv4s" path="res://scripts/game_manager.gd" id="1_0tnpc"]
 [ext_resource type="PackedScene" uid="uid://cegn6y4fagd8" path="res://scenes/player.tscn" id="1_uwrxv"]
 [ext_resource type="Texture2D" uid="uid://bkportl8pjkmd" path="res://assets/sprites/world_tileset.png" id="2_yqjtg"]
 [ext_resource type="PackedScene" uid="uid://ds67sr4s33sq" path="res://scenes/killzone.tscn" id="3_iywne"]
@@ -208,6 +209,18 @@ _data = {
 [node name="Game" type="Node2D" unique_id=246991758]
 
 [node name="GameManager" type="Node" parent="." unique_id=1565630243]
+unique_name_in_owner = true
+script = ExtResource("1_0tnpc")
+
+[node name="ScoreLabel" type="Label" parent="GameManager" unique_id=1613897501]
+offset_left = 116.0
+offset_top = -101.0
+offset_right = 253.0
+offset_bottom = -79.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("8_gee14")
+theme_override_font_sizes/font_size = 8
+text = "Coins collected : X"
 
 [node name="TileMap" type="TileMap" parent="." unique_id=1426223738]
 tile_set = SubResource("TileSet_uwrxv")
@@ -221,6 +234,7 @@ layer_1/tile_data = PackedInt32Array(327682, 0, 0, 327683, 0, 0, 327684, 0, 0, 3
 position = Vector2(393, -64)
 
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=765262484]
+texture_filter = 1
 zoom = Vector2(4, 4)
 limit_bottom = 120
 
@@ -254,11 +268,24 @@ autoplay = &"vertical platform"
 position = Vector2(184, -76)
 script = ExtResource("7_u5sy4")
 
-[node name="Label" type="Label" parent="." unique_id=2086852844]
-offset_left = 35.0
-offset_top = 33.0
-offset_right = 161.0
-offset_bottom = 56.0
+[node name="Texts" type="Node" parent="." unique_id=1740689358]
+
+[node name="Label" type="Label" parent="Texts" unique_id=2086852844]
+offset_left = 49.0
+offset_top = 39.0
+offset_right = 132.0
+offset_bottom = 77.0
 theme_override_fonts/font = ExtResource("8_gee14")
 theme_override_font_sizes/font_size = 8
-text = "Reach the slime..."
+text = "use w,a,s,d to move "
+horizontal_alignment = 1
+autowrap_mode = 1
+
+[node name="Label2" type="Label" parent="Texts" unique_id=1507755542]
+offset_left = 250.0
+offset_top = 35.0
+offset_right = 376.0
+offset_bottom = 58.0
+theme_override_fonts/font = ExtResource("8_gee14")
+theme_override_font_sizes/font_size = 8
+text = "Reach to the top..."
